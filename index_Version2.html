@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AMANI DESIGN — Créativité, Innovation, Impact</title>
+  <meta name="description" content="AMANI DESIGN — agence créative spécialisée en design graphique, branding et communication digitale. Transformons vos idées en projets impactants." />
+  <meta name="theme-color" content="#0A1F44" />
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    :root{
+      --bg:#ffffff;
+      --text:#000000;
+      --brand:#0A1F44;
+      --accent:#FFD700;
+      --card-bg:#ffffff;
+      --shadow: rgba(10,31,68,0.08);
+      --radius:8px;
+      --max-width:1100px;
+      --gap:24px;
+      --muted: #333a44;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      margin:0;
+      background:var(--bg);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+
+    /* Skip link for keyboard users */
+    .skip-link{
+      position: absolute;
+      left: -999px;
+      top: auto;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+    .skip-link:focus{
+      left: 10px;
+      top: 10px;
+      width: auto;
+      height: auto;
+      padding: 8px 12px;
+      background:var(--brand);
+      color:#fff;
+      z-index:1000;
+      border-radius:4px;
+    }
+
+    header{
+      background: linear-gradient(180deg, var(--brand), rgba(10,31,68,0.95));
+      color:#fff;
+      padding:40px 20px;
+      text-align:center;
+    }
+    .container{
+      max-width:var(--max-width);
+      margin:0 auto;
+      padding:0 20px;
+    }
+    header h1{
+      margin:0;
+      font-size:clamp(1.6rem, 4vw, 3rem);
+      letter-spacing:0.02em;
+    }
+    header p{
+      margin:10px 0 0;
+      font-size:clamp(1rem, 2.2vw, 1.25rem);
+      color:var(--accent);
+      font-weight:600;
+    }
+
+    nav{
+      background:var(--brand);
+      color:#fff;
+    }
+    .nav-inner{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:24px;
+      padding:10px 20px;
+    }
+    nav a{
+      color:#fff;
+      text-decoration:none;
+      font-weight:700;
+      padding:6px 8px;
+      border-radius:6px;
+    }
+    nav a:hover,
+    nav a:focus{
+      color:var(--accent);
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(255,215,0,0.12);
+    }
+
+    main{padding:40px 0}
+    section{
+      padding:24px 0;
+    }
+    section h2{
+      color:var(--brand);
+      margin:0 0 16px;
+      font-size:1.5rem;
+      text-align:center;
+    }
+    .lead{
+      text-align:center;
+      max-width:760px;
+      margin:0 auto;
+      color:var(--muted);
+    }
+
+    /* Services grid */
+    .services{
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap:var(--gap);
+      margin-top:20px;
+      align-items:start;
+    }
+    .card{
+      background:var(--card-bg);
+      padding:20px;
+      border-radius:var(--radius);
+      box-shadow: 0 6px 18px var(--shadow);
+      min-height:150px;
+      display:flex;
+      flex-direction:column;
+      gap:8px;
+      transition:transform .18s ease, box-shadow .18s ease;
+    }
+    .card:hover,
+    .card:focus-within{
+      transform: translateY(-6px);
+      box-shadow: 0 12px 30px rgba(10,31,68,0.12);
+    }
+    .card h3{ color:var(--brand); margin:0; font-size:1.1rem }
+    .card p{ margin:0; color:var(--muted); flex:1 }
+
+    /* Contact */
+    .contact-list{ text-align:center; color:var(--muted); margin-top:8px }
+    .contact-list a{ color:var(--brand); text-decoration:none; font-weight:600 }
+    .contact-list a:hover{ color:var(--accent) }
+
+    footer{
+      background:var(--brand);
+      color:#fff;
+      text-align:center;
+      padding:18px;
+      margin-top:30px;
+    }
+    .social-icons{
+      margin-top:10px;
+      display:flex;
+      justify-content:center;
+      gap:12px;
+      align-items:center;
+    }
+    .social-icons a{
+      display:inline-flex;
+      width:40px;
+      height:40px;
+      align-items:center;
+      justify-content:center;
+      border-radius:8px;
+      background:rgba(255,255,255,0.06);
+      transition:transform .2s ease, background .2s ease;
+    }
+    .social-icons a:focus{ outline:3px solid rgba(255,215,0,0.18) }
+    .social-icons a:hover{ transform:scale(1.08); background:rgba(255,255,255,0.09) }
+    .social-icons svg{ width:20px; height:20px; fill:#fff }
+
+    a:focus{ outline-offset:3px }
+    @media (prefers-reduced-motion: reduce){
+      *{transition:none!important}
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <header>
+    <div class="container">
+      <h1>AMANI DESIGN</h1>
+      <p>Créativité • Innovation • Impact</p>
+    </div>
+  </header>
+
+  <nav aria-label="Navigation principale">
+    <div class="nav-inner container">
+      <a href="#about">À propos</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section id="about" class="container" aria-labelledby="about-title">
+      <h2 id="about-title">À propos de nous</h2>
+      <p class="lead">AMANI DESIGN est une agence créative spécialisée dans le design graphique, la communication visuelle et le branding. Nous transformons vos idées en projets uniques et impactants.</p>
+    </section>
+
+    <section id="services" class="container" aria-labelledby="services-title">
+      <h2 id="services-title">Nos Services</h2>
+      <div class="services" role="list">
+        <article class="card" role="listitem" aria-label="Design Graphique">
+          <h3>Design Graphique</h3>
+          <p>Création de logos, affiches, flyers et visuels professionnels.</p>
+        </article>
+
+        <article class="card" role="listitem" aria-label="Branding">
+          <h3>Branding</h3>
+          <p>Développement d'identité visuelle cohérente et originale.</p>
+        </article>
+
+        <article class="card" role="listitem" aria-label="Communication Digitale">
+          <h3>Communication Digitale</h3>
+          <p>Conception de contenus pour réseaux sociaux et campagnes digitales.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contactez-nous</h2>
+      <div class="contact-list">
+        <p>Email : <a href="mailto: amanidesign.services@gmail.com"> amanidesign.services@gmail.com</a></p>
+        <p>Téléphone : <a href="tel:+243992712297">+243 992 712 297</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 AMANI DESIGN — Tous droits réservés</p>
+      <div class="social-icons" role="navigation" aria-label="Réseaux sociaux">
+        <a href="https://www.facebook.com/amanidesign" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M22 12.073C22 6.477 17.523 2 11.927 2S1.853 6.477 1.853 12.073C1.853 17.09 5.657 21.05 10.373 21.9v-7.05H8.078v-2.78h2.295V9.845c0-2.27 1.35-3.52 3.417-3.52.99 0 1.989.176 1.989.176v2.187h-1.118c-1.102 0-1.445.685-1.445 1.387v1.663h2.458l-.393 2.78h-2.065V21.9C18.343 21.05 22 17.09 22 12.073z"/>
+          </svg>
+        </a>
+
+        <a href="https://www.youtube.com/amanidesign" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+      
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M23.498 6.186a2.998 2.998 0 00-2.116-2.118C19.648 3.5 12 3.5 12 3.5s-7.648 0-9.382.568A3 3 0 00.502 6.186 31.74 31.74 0 000 12a31.74 31.74 0 00.502 5.814 2.998 2.998 0 002.116 2.118C4.352 20.5 12 20.5 12 20.5s7.648 0 9.382-.568a2.998 2.998 0 002.116-2.118A31.74 31.74 0 0024 12a31.74 31.74 0 00-.502-5.814zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "AMANI DESIGN",
+    "url": "https://amanidesign.com",
+    "logo": "https://amanidesign.com/logo.png",
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "+243992712297",
+        "contactType": "customer service",
+        "availableLanguage": ["French", "English"]
+      }
+    ],
+    "sameAs": [
+      "https://www.facebook.com/amanidesign",
+      "https://www.youtube.com/amanidesign"
+    ]
+  }
+  </script>
+</body>
+</html>
